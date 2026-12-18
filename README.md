@@ -32,5 +32,6 @@ Based in **Bhilai, Chhattisgarh, India**, Acharya **Shiv Prakash Sharma** blends
 
 ### 📫 Connect & Book
 - 🌐 **Website & Booking**: [astrobyshiv.vercel.app](https://astrobyshiv.vercel.app)
+- 📱 **Mobile**: [+91 8602291052](tel:+918602291052)
 - 📧 **Email**: [astrobyshiv@gmail.com](mailto:astrobyshiv@gmail.com)
 - 📍 **Location**: [Bhilai, Chhattisgarh, India](https://maps.app.goo.gl/ekTZcHXE2ACBSRFbA)
